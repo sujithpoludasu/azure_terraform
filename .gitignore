@@ -1,0 +1,5 @@
+.terraform
+.terraform.lock.hcl
+*.tfstate
+creds.md
+terraform.tfstate.backup
